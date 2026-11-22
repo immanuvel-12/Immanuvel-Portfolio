@@ -1,0 +1,16 @@
+export const profile = {
+  name: "Immanuvel S",
+  role: "MERN Stack Developer",
+  secondaryRole: "Full Stack Developer",
+  location: "Bengaluru, Karnataka, India",
+  github: "https://github.com/immanuvel-12",
+  linkedin: "https://www.linkedin.com/in/immanuvel-dev/",
+  email: "immanuel.dev@gmail.com",
+  resumePath: "/resume/Immanuvel_resume.pdf",
+  education: "Bachelor of Computer Applications (BCA)",
+  college: "Scott Christian College",
+  graduation: "2026",
+  training: "6 Months of MERN Stack Development Training",
+  trainingOrganization: "JSpiders, Bengaluru",
+  objective: "Seeking Fresher / Entry-Level MERN Stack Developer opportunities",
+};
