@@ -208,7 +208,7 @@ function CertificateCard({ certificate, index }) {
       </CertificateMedia>
 
       <div className="certificate-info">
-        <span className="certificate-index">0{index + 1} / INTERNSHIP</span>
+        <span className="certificate-index">0{index + 1} / CERTIFICATE</span>
 
         <h3>{certificate.title}</h3>
         <p>{certificate.organization}</p>
