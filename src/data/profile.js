@@ -6,7 +6,7 @@ export const profile = {
   github: "https://github.com/immanuvel-12",
   linkedin: "https://www.linkedin.com/in/immanuvel-dev/",
   email: "immanuvel.dev@gmail.com",
-  resumePath: "/resume/Immanuvel_Resume.pdf",
+  resumePath: "/resume/Immanuvel_S_MERN_Stack_Developer.pdf",
   education: "Bachelor of Computer Applications (BCA)",
   college: "Scott Christian College",
   graduation: "2026",
